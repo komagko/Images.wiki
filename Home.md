@@ -1,0 +1,3 @@
+Welcome to the Images wiki!
+![footer](https://user-images.githubusercontent.com/70317557/211477145-35f6511c-4bf6-4552-b274-a14cf41143c0.jpg)
+![header](https://user-images.githubusercontent.com/70317557/211477171-668b2a34-1930-4a5d-8e4d-00918ffd6de5.jpg)
