@@ -6,3 +6,4 @@ Welcome to the Images wiki!
 ![logo2](https://user-images.githubusercontent.com/70317557/214454548-4c19d9d7-2738-4bec-939c-354c587f0bea.png)
 ![Seal_of_the_Department_of_Foreign_Affairs_of_the_Philippines svg](https://github.com/komagko/Images/assets/70317557/6dfec917-55cc-4e68-9a1a-e5d42fd568a8)
 ![Blue And Black Modern Professional Business Card](https://github.com/user-attachments/assets/7733a84f-d7fc-4698-95df-4c6150bf9616)
+![Blue And Black Modern Professional Business Card (2)](https://github.com/user-attachments/assets/07432bfb-06c6-4910-8c55-574715bd17d0)
